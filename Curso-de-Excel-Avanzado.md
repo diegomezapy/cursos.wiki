@@ -1,6 +1,8 @@
 
+***
+![](https://i.imgur.com/shfwfva.jpeg)
 
-
+***
 
 # Curso Excel Avanzado: Optimización del Análisis de Datos con Power Pivot, Power Query y Modelo de Datos.
 
