@@ -1,5 +1,4 @@
-![](https://i.imgur.com/uBZMCVK.png){width=10% height=10%}
-
+<img src="https://i.imgur.com/uBZMCVK.png" width="5%" height="5%">
 
 # Curso Excel Avanzado: Optimización del Análisis de Datos
 
