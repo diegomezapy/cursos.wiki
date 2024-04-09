@@ -1,3 +1,6 @@
+![](https://i.imgur.com/uBZMCVK.png){width=10% height=10%}
+
+
 # Curso Excel Avanzado: Optimización del Análisis de Datos
 
 ## Requisitos para Estudiantes/Clientes:
