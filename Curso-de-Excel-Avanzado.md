@@ -19,8 +19,25 @@
 > ## Población Objetivo:
 >> Profesionales, analistas de datos, estudiantes y cualquier persona interesada en mejorar sus habilidades en el manejo y análisis de datos utilizando Excel y herramientas avanzadas.
 
+
+> ## Contenidos a desarrollar
+1. Introducción a los modelos de datos y su importancia en el análisis de datos.
+2. Fundamentos de Excel: repaso de funciones y fórmulas básicas.
+3. Uso avanzado de Power Query para la importación y transformación de datos.
+4. Utilización de Power Pivot para crear y gestionar modelos de datos en Excel.
+5. Relaciones entre tablas y manejo de datos relacionales en Power Pivot.
+6. Creación y personalización de medidas y cálculos mediante DAX (Data Analysis Expressions).
+7. Construcción de informes interactivos utilizando Power View y Power Map.
+8. Integración de datos externos y fuentes de datos en modelos de datos de Excel.
+9. Optimización de modelos de datos para mejorar el rendimiento y la eficiencia.
+10. Casos prácticos y ejemplos de aplicación en diferentes contextos profesionales.
+11. Estrategias para la presentación efectiva de datos y visualización de información.
+12. Buenas prácticas en el diseño y mantenimiento de modelos de datos en Excel.
+13. Exploración de recursos adicionales y herramientas complementarias para análisis de datos avanzado.
+14. Sesiones de resolución de problemas y preguntas frecuentes sobre modelos de datos en Excel.
+
 > ## Tiempo Reloj Necesario para Desarrollar:
->> El curso se desarrollará a lo largo de X semanas, con un total de Y horas de contenido. Se estima que los estudiantes necesitarán dedicar aproximadamente Z horas a la semana para completar las lecciones y realizar las prácticas sugeridas.
+>> El curso se desarrollará a lo largo de 4 semanas, con un total de 40 horas de contenido. Se estima que los estudiantes necesitarán dedicar aproximadamente 8 horas a la semana para completar las lecciones y realizar las prácticas sugeridas.
 
 > ## Modalidad Online:
 >> El curso se impartirá completamente en línea a través de una plataforma de aprendizaje virtual. Los estudiantes tendrán acceso a materiales de estudio, videos explicativos, ejercicios prácticos y foros de discusión para interactuar con el instructor y otros participantes.
