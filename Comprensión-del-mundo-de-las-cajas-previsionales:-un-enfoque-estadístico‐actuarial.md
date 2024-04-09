@@ -1,9 +1,8 @@
 
 ***
-![](https://i.imgur.com/NCHUAlV.jpeg)
+![GIF](https://miro.medium.com/v2/resize:fit:720/format:webp/0*08dAfJ2wmnmqgsrl.gif)
 
 ***
-
 
 # Curso: Comprensión del mundo de las cajas previsionales: un enfoque estadístico-actuarial
 
