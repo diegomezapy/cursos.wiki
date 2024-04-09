@@ -1,12 +1,3 @@
-Welcome to the cursos wiki!
-
----
-title: "Curso Excel Avanzado"
-author: "Tu Nombre"
-date: "`r format(Sys.Date(), '%d de %B de %Y')`"
-output: html_document
----
-
 # Curso Excel Avanzado: Optimización del Análisis de Datos
 
 ## Requisitos para Estudiantes/Clientes:
