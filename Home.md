@@ -28,4 +28,3 @@ El curso estará disponible para tomar en cualquier momento, ya que estará comp
 En este enlace mi currículum vitae
 [CV_Diego_Meza](https://rpubs.com/diegomeza/CV_Diego_Meza)
 
-![](https://i.imgur.com/pnVL9RV.png)
