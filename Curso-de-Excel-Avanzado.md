@@ -49,6 +49,15 @@
 
 En este enlace mi currículum vitae
 
+> ## El instructor
+
+>> Diego Meza
+
+>> [**dmeza.py\@gmail.com**](mailto:dmeza.py@gmail.com){.email}
+
+
+>> Licenciado en Ciencias Matemática Estadística por la Facultad de Ciencias Exactas y Naturales de la Universidad Nacional de Asunción, mismo lugar donde realizó el curso de Maestría en Matemática Estadística. Actualmente se dedica a enseñar estadísticas en la universidad y como jefe de departamento de estadística actuarial tiene a su cargo la responsabilidad de trabajar sobre datos de encuestas y especialmente registros administrativos de la institución para construir y mantener actualizados los indicadores principales sobre el mercado de trabajo, estadísticas macroeconómicos y en especial los datos relacionados a los trabajadores cotizantes activos, jubilados y pensionados por el instituto. Adicionalmente contribuye en la elaboración de proyecciones demográficas, del mercado de trabajo, económicas y actuariales para la generación de estudios de sostenibilidad del fondo de pensiones. Esto apoyado principalmente en el manejo de una excelente herramienta como es el software R.
+
 
 dbmeza@ips.gov.py
 
