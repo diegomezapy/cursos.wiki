@@ -1,4 +1,3 @@
-<img src="https://i.imgur.com/uBZMCVK.png" width="25%" height="25%">
 
 # Curso Excel Avanzado: Optimización del Análisis de Datos
 
@@ -24,3 +23,9 @@ El costo del curso será de $X dólares/euros, que incluirá el acceso al conten
 ## Días Disponibles y Horarios:
 El curso estará disponible para tomar en cualquier momento, ya que estará completamente en línea y los estudiantes podrán acceder al contenido en cualquier momento y desde cualquier lugar con conexión a internet. No hay horarios específicos para las clases, lo que permite una mayor flexibilidad para los participantes.
 
+<img src="https://i.imgur.com/uBZMCVK.png" width="25%" height="25%">
+
+En este enlace mi currículum vitae
+[CV_Diego_Meza](https://rpubs.com/diegomeza/CV_Diego_Meza)
+
+![](https://i.imgur.com/pnVL9RV.png)
