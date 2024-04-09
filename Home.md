@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/uBZMCVK.png" width="5%" height="5%">
+<img src="https://i.imgur.com/uBZMCVK.png" width="25%" height="25%">
 
 # Curso Excel Avanzado: Optimización del Análisis de Datos
 
