@@ -1,4 +1,4 @@
-# Curso corto: Comprensión del mundo de las cajas previsionales: un enfoque estadístico-actuarial
+# Curso: Comprensión del mundo de las cajas previsionales: un enfoque estadístico-actuarial
 
 ## Descripción:
 
