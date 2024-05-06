@@ -1,6 +1,6 @@
 
 ***
-<img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fsegalbenz.com%2Fblog%2Fresearch-statistics-guide-communications-strategy&psig=AOvVaw1bAIjcFTmuv1bfXQGUSLF6&ust=1715071655776000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCLjBl_jR-IUDFQAAAAAdAAAAABBg" width="85%" height="85%">
+<img src="https://imgur.com/lWgp6Gy" width="85%" height="85%">
 ***
 
 # Datos abiertos y análisis estadístico para investigadores, abordaje con recursos gratuitos
