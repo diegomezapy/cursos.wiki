@@ -26,20 +26,42 @@ Ya sea que estés comenzando tu carrera como investigador o que desees llevar tu
 > Este curso está dirigido a investigadores de todas las disciplinas interesados en mejorar sus habilidades en la gestión y análisis de datos abiertos. También es adecuado para estudiantes y profesionales que deseen utilizar datos públicos en sus proyectos de investigación.
 
 ## Contenidos a Desarrollar:
-1. Introducción a la gestión de datos abiertos: importancia y aplicaciones en la investigación.
-2. Fuentes de datos públicos: portales gubernamentales, repositorios de investigación, bases de datos académicas, entre otros.
-3. Estrategias de búsqueda y acceso a datos públicos: motores de búsqueda especializados, portales de datos abiertos y otras fuentes.
-4. Preprocesamiento y limpieza de datos públicos: técnicas y herramientas para garantizar la calidad de los datos.
-5. Análisis exploratorio de datos públicos: visualización, descripción y detección de patrones en los datos.
-6. Herramientas gratuitas para análisis de datos: introducción a R, Python y otras herramientas de código abierto.
-7. Casos de estudio y ejemplos prácticos: aplicaciones de análisis de datos públicos en diversas áreas de investigación.
-8. Aspectos éticos y legales: consideraciones sobre privacidad, propiedad intelectual y cumplimiento normativo en el uso de datos públicos.
+### Módulo 1: Gestión y Preparación de Datos Abiertos
+#### Clase 1: Introducción y Acceso a Datos Abiertos
+- **Introducción a la gestión de datos abiertos**: Importancia y aplicaciones en diferentes campos de la investigación.
+- **Fuentes de datos públicos**: Exploración de portales gubernamentales, repositorios de investigación y bases de datos académicas.
+- **Instalación y uso de software libre R Studio**: Configuración inicial y visión general de la interfaz.
+- **Acceso y lectura de datos abiertos con R**: Técnicas para cargar y manejar datos desde diversas fuentes.
+- **Estudio de caso**: Análisis de los datos de la Encuesta Permanente de Hogares.
+
+#### Clase 2: Preprocesamiento y Limpieza de Datos
+- **Preprocesamiento y limpieza de datos abiertos con R**: Técnicas y herramientas para garantizar la calidad de los datos, incluyendo la manipulación de datos faltantes, normalización y transformación de datos.
+- **Estudio de caso**: Manejo de datos provenientes de la función pública.
+
+#### Clase 3: Análisis Exploratorio de Datos
+- **Análisis exploratorio de datos públicos con R**: Visualización avanzada, descripción estadística y detección de patrones en los datos.
+- **Estudio de caso**: Análisis de datos de importaciones y exportaciones utilizando gráficos complejos y estadísticas descriptivas.
+
+### Módulo 2: Análisis Avanzado y Consideraciones Éticas
+
+#### Clase 1: Análisis Inferencial con Datos Abiertos
+- **Análisis inferencial con R**: Técnicas para realizar inferencias estadísticas que pueden ayudar a extraer conclusiones y realizar predicciones basadas en datos públicos.
+- **Estudio de caso**: Aplicación de análisis inferencial a datos del Ministerio de Educación y Cultura (MEC).
+
+#### Clase 2: Aplicaciones Específicas de Datos Abiertos
+- **Estudio de caso en salud pública**: Análisis de datos abiertos en salud, incluyendo tendencias epidemiológicas, evaluación de políticas de salud y más.
+- **Visualización de datos avanzada**: Uso de gráficos especializados para la representación de datos de salud.
+
+#### Clase 3: Consideraciones Éticas y Legales
+- **Aspectos éticos y legales en el uso de datos abiertos**: Consideraciones sobre privacidad, propiedad intelectual y cumplimiento normativo.
+- **Estudio de caso**: Análisis de datos económicos y de deuda pública, con énfasis en la ética de la utilización de datos sensibles.
+- **Discusión**: Impacto social y político del uso de datos abiertos.
+
+Cada clase del curso está diseñada para no solo proporcionar habilidades técnicas en el manejo de R, sino también para fomentar una comprensión profunda de los principios éticos y prácticos necesarios para trabajar con datos abiertos en un contexto responsable y efectivo.
 
 ## Modalidad y Duración del Curso:
-> El curso se llevará a cabo en línea a lo largo de 4 semanas, con un total de 40 horas de contenido. Los participantes tendrán acceso a materiales de estudio, videos explicativos y actividades prácticas para completar a su propio ritmo.
+> El curso se llevará a cabo en línea a lo largo de 6 semanas, con un total de 12 horas de clases virtuales con tutorías sincrónicas y 28 horas a distancia. Los participantes tendrán acceso a materiales de estudio, videos explicativos y actividades prácticas para completar a su propio ritmo.
 
-## Tiempo Reloj Necesario para Desarrollar:
-> El curso se desarrollará a lo largo de 4 semanas, con un total de 40 horas de contenido. Se estima que los estudiantes necesitarán dedicar aproximadamente 8 horas a la semana para completar las lecciones y realizar las prácticas sugeridas.
 
 ## Días Disponibles y Horarios:
 > El curso estará disponible para tomar en cualquier momento, ya que estará completamente en línea y los estudiantes podrán acceder al contenido en cualquier momento y desde cualquier lugar con conexión a internet. No hay horarios específicos para las clases, lo que permite una mayor flexibilidad para los participantes.
