@@ -23,54 +23,44 @@ Funcionarios públicos
 Público en general interesado en la temática
 
 
-## Metodología:
-
-El curso se dictará de forma presencial o virtual, con una duración total de 20 horas. Se combinarán clases teóricas con ejercicios prácticos, análisis de casos reales y talleres prácticos de software.
+## Metodología
+El curso se dictará de forma virtual mediante tutorías sincrónicas, con una duración total de 12 horas sincrónicas más 38 horas a distancia. Se combinarán clases teóricas con ejercicios prácticos, análisis de casos reales y talleres prácticos de aplicación de software.
 
 ## Contenido:
 
-### Módulo 1: Introducción a las cajas previsionales
+Módulo 1: Análisis Demográfico (6 clases de 2 horas, 6 horas de trabajo en casa)
 
-* Definición y objetivos de las cajas previsionales
-* Evolución histórica de los sistemas previsionales en Paraguay
-* Tipologías de cajas previsionales
-* Marco legal y regulatorio
+> Clase 1: Fundamentos de los Esquemas de Pensiones
+>> Introducción a los esquemas de pensiones y conceptos básicos.
+Visión general y reglas de participación de las principales cajas previsionales del país.
+Análisis de las estructuras y beneficios.
+Variables demográficas clave y tablas de mortalidad.
+Preparación y proyección de datos demográficos en Excel.
 
-### Módulo 2: Fundamentos estadísticos y actuariales
+> Clase 2: Simulación y Análisis Demográfico en Excel
+>> Simulación de cambios demográficos y su impacto en las pensiones.
+Construcción de modelos demográficos en Excel.
+Análisis de escenarios demográficos.
 
-* Conceptos básicos de estadística y probabilidad
-* Aplicación de la estadística en el análisis de datos previsionales
-* Introducción a la matemática actuarial
-* Funciones matemáticas aplicadas a las cajas previsionales
+> Clase 3: Indicadores Económicos y Proyecciones
+>> Influencia de indicadores económicos en los sistemas de pensiones.
+Modelado de proyecciones económicas en Excel.
 
-### Módulo 3: Financiación de los sistemas previsionales
+Módulo 2: Cobertura del Sistema y Modelado de Flujos de Caja (3 clases de 2 horas, 6 horas de trabajo en casa)
 
-* Sistemas de reparto y capitalización individual
-* Cálculo del costo actuarial de los beneficios previsionales
-* Equilibrio financiero y sostenibilidad de las cajas previsionales
-* Reservas técnicas y gestión de riesgos
+> Clase 1: Cobertura y Reformas del Sistema de Pensiones
+>> Análisis de la cobertura actual y potencial del sistema de pensiones.
+Discusión sobre políticas y reformas previsionales.
 
-### Módulo 4: Gestión de inversiones
+> Clase 2: Modelado de Flujos de Caja
+>> Ingresos de contribuciones y pagos de beneficios.
+Uso de Excel para la simulación de flujos de caja a largo plazo.
 
-* Principios de inversión para cajas previsionales
-* Estrategias de inversión y diversificación
-* Análisis de riesgo y retorno
-* Evaluación del desempeño de las inversiones
-
-### Módulo 5: Diseño de beneficios previsionales
-
-* Criterios para la determinación de los beneficios
-* Niveles de suficiencia y equidad
-* Impacto de los cambios demográficos en los beneficios
-* Reformas previsionales y sostenibilidad
-
-### Módulo 6: Software libre para el análisis de datos y simulaciones
-
-* Introducción a software libre como OSAM y R
-* Acceso y procesamiento de datos abiertos
-* Simulación de diferentes escenarios de los sistemas previsionales
-* Análisis de sensibilidad y proyecciones a largo plazo
-* Evaluación:
+> Clase 3: Análisis Financiero y Actuarial Avanzado en Excel
+>> Cálculo del valor actual de los beneficios futuros.
+Técnicas de descuento y cálculo del valor actual neto (VAN).
+Discusión sobre mejores prácticas en la gestión de pensiones.
+Uso de tablas dinámicas, Solver y macros para análisis actuarial.
 
 La evaluación del curso se realizará mediante la participación activa en las clases, la realización de ejercicios prácticos, talleres de software y un examen final.
 
@@ -80,17 +70,15 @@ Al finalizar este curso, los participantes serán capaces de:
 
 * Comprender el funcionamiento de las cajas previsionales desde una perspectiva estadístico-actuarial.
 * Evaluar el riesgo actuarial de los sistemas previsionales.
-* Analizar la gestión de inversiones de las cajas previsionales.
 * Comprender los desafíos y oportunidades que enfrentan los sistemas previsionales en Paraguay.
-* Utilizar software libre para acceder y procesar datos abiertos.
 * Realizar simulaciones de diferentes escenarios de los sistemas previsionales.
-* Analizar la sensibilidad de los resultados a diferentes variables.
 * Realizar proyecciones a largo plazo de los sistemas previsionales.
-
+* Desarrollar habilidades en la simulación y análisis de datos demográficos y económicos relevantes para las pensiones.
+* Aplicar técnicas actuariales avanzadas en Excel para evaluar la sostenibilidad y eficacia financiera de los sistemas de pensiones.
 
 
 ## Tiempo Reloj Necesario para Desarrollar:
-> El curso se desarrollará a lo largo de 4 semanas, con un total de 40 horas de contenido. Se estima que los estudiantes necesitarán dedicar aproximadamente 8 horas a la semana para completar las lecciones y realizar las prácticas sugeridas.
+> El curso se desarrollará a lo largo de 6 semanas, tres semanas por cada módulo, con un total de 40 horas de contenido. Se estima que los estudiantes necesitarán dedicar aproximadamente 8 horas a la semana para completar las lecciones y realizar las prácticas sugeridas.
 
 ## Modalidad Online:
 > El curso se impartirá completamente en línea a través de una plataforma de aprendizaje virtual. Los estudiantes tendrán acceso a materiales de estudio, videos explicativos, ejercicios prácticos y foros de discusión para interactuar con el instructor y otros participantes.
