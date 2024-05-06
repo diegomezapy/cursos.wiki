@@ -1,6 +1,6 @@
 
 ***
-<img src="https://imgur.com/lWgp6Gy" width="85%" height="85%">
+<img src="https://i.imgur.com/lWgp6Gy.gif" width="85%" height="85%">
 
 ***
 
