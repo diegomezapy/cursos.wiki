@@ -8,7 +8,7 @@
 
 ## Descripción:
 
-Este curso corto tiene como objetivo proporcionar una introducción al complejo ámbito de las cajas previsionales desde una perspectiva estadístico-actuarial. Se abordarán conceptos fundamentales como la financiación de los sistemas previsionales, la evaluación del riesgo actuarial, la gestión de inversiones, el diseño de beneficios y la utilización de software libre para el análisis de datos y la generación de simulaciones.
+Este curso corto tiene como objetivo proporcionar una introducción al complejo ámbito de las cajas previsionales desde una perspectiva estadístico-actuarial. Se abordarán conceptos fundamentales como la financiación de los sistemas previsionales, la evaluación del riesgo actuarial, el diseño de beneficios y la utilización de software Excel para el análisis de datos y la generación de simulaciones.
 
 ## Destinatarios:
 
