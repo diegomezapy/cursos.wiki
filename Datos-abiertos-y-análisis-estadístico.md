@@ -1,6 +1,7 @@
 
 ***
 <img src="https://imgur.com/lWgp6Gy" width="85%" height="85%">
+
 ***
 
 # Datos abiertos y análisis estadístico para investigadores, abordaje con recursos gratuitos
