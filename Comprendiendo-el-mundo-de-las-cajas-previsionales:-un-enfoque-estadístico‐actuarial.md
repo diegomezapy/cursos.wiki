@@ -31,36 +31,36 @@ El curso se dictará de forma virtual mediante tutorías sincrónicas, con una d
 Módulo 1: Análisis Demográfico (6 clases de 2 horas, 6 horas de trabajo en casa)
 
 > Clase 1: Fundamentos de los Esquemas de Pensiones
->> Introducción a los esquemas de pensiones y conceptos básicos.
-Visión general y reglas de participación de las principales cajas previsionales del país.
-Análisis de las estructuras y beneficios.
-Variables demográficas clave y tablas de mortalidad.
-Preparación y proyección de datos demográficos en Excel.
+- Introducción a los esquemas de pensiones y conceptos básicos.
+- Visión general y reglas de participación de las principales cajas previsionales del país.
+- Análisis de las estructuras y beneficios.
+- Variables demográficas clave y tablas de mortalidad.
+- Preparación y proyección de datos demográficos en Excel.
 
 > Clase 2: Simulación y Análisis Demográfico en Excel
->> Simulación de cambios demográficos y su impacto en las pensiones.
-Construcción de modelos demográficos en Excel.
-Análisis de escenarios demográficos.
+- Simulación de cambios demográficos y su impacto en las pensiones.
+- Construcción de modelos demográficos en Excel.
+- Análisis de escenarios demográficos.
 
 > Clase 3: Indicadores Económicos y Proyecciones
->> Influencia de indicadores económicos en los sistemas de pensiones.
-Modelado de proyecciones económicas en Excel.
+- Influencia de indicadores económicos en los sistemas de pensiones.
+- Modelado de proyecciones económicas en Excel.
 
 Módulo 2: Cobertura del Sistema y Modelado de Flujos de Caja (3 clases de 2 horas, 6 horas de trabajo en casa)
 
 > Clase 1: Cobertura y Reformas del Sistema de Pensiones
->> Análisis de la cobertura actual y potencial del sistema de pensiones.
-Discusión sobre políticas y reformas previsionales.
+- Análisis de la cobertura actual y potencial del sistema de pensiones.
+- Discusión sobre políticas y reformas previsionales.
 
 > Clase 2: Modelado de Flujos de Caja
->> Ingresos de contribuciones y pagos de beneficios.
-Uso de Excel para la simulación de flujos de caja a largo plazo.
+- Ingresos de contribuciones y pagos de beneficios.
+- Uso de Excel para la simulación de flujos de caja a largo plazo.
 
 > Clase 3: Análisis Financiero y Actuarial Avanzado en Excel
->> Cálculo del valor actual de los beneficios futuros.
-Técnicas de descuento y cálculo del valor actual neto (VAN).
-Discusión sobre mejores prácticas en la gestión de pensiones.
-Uso de tablas dinámicas, Solver y macros para análisis actuarial.
+- Cálculo del valor actual de los beneficios futuros.
+- Técnicas de descuento y cálculo del valor actual neto (VAN).
+- Discusión sobre mejores prácticas en la gestión de pensiones.
+- Uso de tablas dinámicas, Solver y macros para análisis actuarial.
 
 La evaluación del curso se realizará mediante la participación activa en las clases, la realización de ejercicios prácticos, talleres de software y un examen final.
 
