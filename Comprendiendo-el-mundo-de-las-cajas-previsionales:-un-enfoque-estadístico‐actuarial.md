@@ -4,7 +4,7 @@
 
 ***
 
-# Curso: Comprensión del mundo de las cajas previsionales: un enfoque estadístico-actuarial
+# Curso: Comprendiendo el mundo de las cajas previsionales: un enfoque estadístico-actuarial
 
 ## Descripción:
 
